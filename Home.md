@@ -1,0 +1,1 @@
+Discordbot「メインbot」の公式Wikiへようこそ！
